@@ -93,7 +93,10 @@ def interactive_mode():
             print()
             print_board(board)
             continue
-    print("Congratulations! You won!")
+    if (count_marbles(board) == 1):
+        print("Congratulations! You won!")
+    else: 
+        print("No more legal moves. Game over.")
 
 # Solver mode: attempt to find a solution
 def solver_mode():
